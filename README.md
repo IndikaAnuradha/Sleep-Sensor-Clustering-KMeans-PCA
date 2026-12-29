@@ -167,9 +167,9 @@ they were directly equivalent.
 These figures were generated from the synthetic demonstration, not from the
 original research measurements.
 
-![Synthetic demonstration of K-means clusters projected into PCA space](examples/synthetic_pca.png)
+![Synthetic demonstration of K-means clusters projected into PCA space](synthetic_pca.png)
 
-![Synthetic three-feature cluster visualization](examples/synthetic_3d.png)
+![Synthetic three-feature cluster visualization](synthetic_3d.png)
 
 ## Repository structure
 
