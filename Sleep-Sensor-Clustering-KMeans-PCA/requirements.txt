@@ -1,0 +1,3 @@
+# Run from the repository root.
+-e .[notebook]
+# Optional interactive Plotly: python -m pip install -e ".[interactive]"

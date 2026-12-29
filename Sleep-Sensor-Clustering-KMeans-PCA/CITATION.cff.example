@@ -1,0 +1,14 @@
+# Rename to CITATION.cff only after verifying the author list and metadata.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Sleep Sensor Clustering with K-means and PCA"
+type: software
+authors:
+  - given-names: "REPLACE WITH VERIFIED GIVEN NAMES"
+    family-names: "REPLACE WITH VERIFIED FAMILY NAME"
+version: 0.1.0
+keywords:
+  - K-means
+  - PCA
+  - clustering
+  - sleep sensor data
