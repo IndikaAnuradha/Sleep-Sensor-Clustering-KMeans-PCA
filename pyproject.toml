@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sleep-sensor-clustering"
+version = "0.1.0"
+description = "Exploratory K-means clustering and PCA visualization of sleep-related sensor data."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipykernel"]
+interactive = ["plotly"]
+
+[project.scripts]
+sleep-cluster = "sleep_cluster.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
