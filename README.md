@@ -212,9 +212,4 @@ See VALIDATION.md for details and the environment used during packaging.
   HTML can contain underlying sensitive values. Never publish them without
   an appropriate data-sharing review.
 
-## Attribution and licensing
 
-Confirm the full author/contributor list and rights to release the code
-before making the repository public. No software license is selected in
-this package; once authorized, add the chosen license and verified citation
-metadata. Third-party dependencies retain their own licenses.
